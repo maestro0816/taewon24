@@ -1,21 +1,267 @@
-<!doctype html>
-<html lang="ko">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>태원익스프레스 | 부산 보관이사·포장이사 전문</title>
-    <meta name="description" content="부산 전지역 보관이사·포장이사 전문 태원익스프레스. 지게차 컨테이너 통째 적재, 100% 자가 창고 부지 운영, 손 없는 날 달력 안내." />
-    <meta property="og:title" content="태원익스프레스 | 부산 보관이사·포장이사 전문" />
-    <meta property="og:description" content="부산 전지역 보관이사·포장이사 전문 태원익스프레스. 지게차 컨테이너 통째 적재, 100% 자가 창고 부지 운영, 손 없는 날 달력 안내." />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>태원익스프레스 | 부산 보관이사 전문</title>
+<meta name="description" content="부산 보관이사 태원익스프레스. 컨테이너째 하차·적재해 자가 창고 부지에 보관합니다. 손 없는 날 달력 안내. 상담 010-4550-1114">
+<meta property="og:title" content="태원익스프레스 | 부산 보관이사 전문">
+<meta property="og:description" content="부산 보관이사 태원익스프레스. 컨테이너째 하차·적재해 자가 창고 부지에 보관합니다. 손 없는 날 달력 안내. 상담 010-4550-1114">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/img/logo.svg">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet"><style>*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Pretendard,'Malgun Gothic',sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;word-break:keep-all;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}ul,ol{list-style:none}button{font:inherit;color:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.map{width:100%;height:100%;min-height:300px;border:0;display:block}
+.info div{display:grid;grid-template-columns:140px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}.info dt{font-weight:700}
+.calhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;font-size:18px}.calhead button{width:36px;height:36px;border:1px solid var(--line);background:transparent}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center;font-size:15px}.days .w{font-size:13px;opacity:.55;padding:4px 0}.days .d{padding:7px 0}.days .good{background:var(--or);color:#fff;font-weight:800}.days .today{box-shadow:inset 0 0 0 2px currentColor}
+.legend{display:flex;align-items:center;gap:8px;font-size:13px;margin-top:12px}.legend i{width:12px;height:12px;background:var(--or)}
+.tabbar{display:flex;border-bottom:2px solid var(--line)}.tabbar button{flex:1;background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;padding:12px 4px;font-weight:700;opacity:.55}.tabbar button[aria-selected=true]{opacity:1;border-bottom-color:var(--or)}
+label{display:flex;gap:14px;padding:15px 0;border-bottom:1px solid var(--line);cursor:pointer}input{width:19px;height:19px;margin-top:3px;accent-color:var(--or);flex:none}label b{display:block;font-weight:600}label em{display:block;font-style:normal;font-size:14px;opacity:.65}label:has(:checked) b{text-decoration:line-through;opacity:.5}
+.nextdays{display:flex;gap:8px}.nextdays span{flex:1;text-align:center;font-weight:800;font-size:30px;line-height:1.2;padding:8px 0;border:1px solid currentColor}.nextdays small{display:block;font-size:12px;font-weight:500}.brand{display:flex;align-items:center;gap:11px;white-space:nowrap}.brand img{width:42px;height:42px;object-fit:cover}.brand b{display:block;font-size:20px;line-height:1.25;letter-spacing:-.02em}.brand small{display:block;font-size:12px;opacity:.7}
+:root{--ink:#14181d;--bg:#fff;--or:#e5640a;--line:#dfe2e6;--night:#101317}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.over{position:fixed;inset:0 0 auto;z-index:30;color:#fff;transition:background .25s}.over.solid{background:var(--night)}
+.over .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}.over nav{display:flex;gap:34px;font-weight:600;white-space:nowrap}
+.pill{background:var(--or);color:#fff;padding:11px 22px;font-weight:800;white-space:nowrap}
+.hero{height:min(100vh,880px);min-height:600px;display:flex;align-items:flex-end;color:#fff;background:linear-gradient(0deg,rgba(10,12,16,.9),rgba(10,12,16,.15) 55%,rgba(10,12,16,.5)),url(/img/p5.jpg) center 40%/cover}
+.hero .wrap{width:100%;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end;padding-bottom:56px}
+h1{font-size:clamp(42px,7vw,96px);line-height:1.08;letter-spacing:-.05em;font-weight:800}.hero p{margin-top:20px;font-size:19px;max-width:560px;opacity:.85}
+.heroCall{border-left:3px solid var(--or);padding-left:22px}.heroCall small{display:block;opacity:.75}.heroCall a{font-size:36px;font-weight:800;white-space:nowrap}
+h2{font-size:clamp(30px,4.4vw,56px);line-height:1.2;letter-spacing:-.04em;font-weight:800}
+section{padding:120px 0}.lead{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end;margin-bottom:60px}.lead p{font-size:18px;color:#59616b}
+#process{background:var(--night);color:#fff;padding-bottom:40px}#process .lead p{color:#a7aeb8}
+.story{display:grid;grid-template-columns:1.35fr 1fr;gap:64px}.stage{position:sticky;top:110px;height:min(70vh,620px);align-self:start}.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s}.stage img.on{opacity:1}
+.story li{min-height:min(70vh,620px);display:flex;flex-direction:column;justify-content:center;opacity:.28;transition:opacity .3s}.story li.on{opacity:1}.story li i{font-style:normal;font-size:76px;font-weight:200;color:var(--or);line-height:1}.story h3{font-size:30px;margin:18px 0 12px;letter-spacing:-.03em}.story li p{color:#b8bec7;font-size:17px}.story li img{display:none}
+.routes{border-top:2px solid var(--ink)}.route{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:center;padding:30px 0;border-bottom:1px solid var(--line)}.route>b{font-size:20px}
+.route ol{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.route li{padding:18px 14px;background:#eef0f2;color:#5d646d;font-size:15px}.route.ours li{background:var(--or);color:#fff;font-weight:700}
+.note{margin-top:20px;color:#59616b}
+.svc{display:grid;grid-template-columns:1fr 1fr}.svc article{position:relative;min-height:620px;display:flex;align-items:flex-end;color:#fff;padding:48px;background:linear-gradient(0deg,rgba(10,12,16,.93) 35%,rgba(10,12,16,.1)),var(--ph) center/cover}.svc article+article{border-left:4px solid #fff}
+.svc h3{font-size:40px;letter-spacing:-.03em}.svc p{margin:10px 0 18px;opacity:.85}.svc li{padding:9px 0;border-top:1px solid rgba(255,255,255,.22)}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 28px 18px;scroll-padding:28px}.strip figure{flex:0 0 min(640px,82vw);scroll-snap-align:start}.strip img{width:100%;height:440px;object-fit:cover}.strip b{display:block;margin-top:14px;font-size:18px}.strip span{color:#59616b;font-size:15px}
+.ready{display:grid;grid-template-columns:1fr 1.25fr;gap:64px;align-items:start}.ready h3{margin-bottom:18px;font-size:22px}.panel{background:#f3f4f6;padding:32px}.panel .calhead button{background:#fff}
+#ready{padding-top:0}
+.cta{background:var(--or);color:#fff;padding:90px 0}.cta .wrap{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}.cta a{font-size:clamp(40px,7vw,88px);font-weight:800;letter-spacing:-.03em;line-height:1}
+#company{background:var(--night);color:#cbd0d8;padding:80px 0}#company h2{color:#fff;font-size:26px;margin-bottom:22px}.co{display:grid;grid-template-columns:1.2fr 160px 1fr;gap:40px}#company .info div{border-color:#2b3038}#company .info dt{color:#fff}
+@media(max-width:900px){.over nav{display:none}section{padding:72px 0}.hero .wrap,.lead,.story,.svc,.ready,.co{grid-template-columns:1fr}.stage{display:none}.story li{min-height:0;opacity:1;padding-bottom:48px}.story li img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:20px}
+.route{grid-template-columns:1fr}.route ol{grid-template-columns:1fr 1fr}.svc article{padding:28px 22px;min-height:520px}.svc article+article{border:0;border-top:4px solid #fff}.strip img{height:260px}.co img{width:160px}.over .pill{padding:9px 12px;font-size:14px}.over .brand small{display:none}}
+.hero{height:min(calc(100vh - 60px),820px);background:linear-gradient(0deg,rgba(38,28,20,.9) 0%,rgba(38,28,20,.75) 40%,rgba(38,28,20,.12) 68%,rgba(38,28,20,.6) 100%),url(/img/p5.jpg) center 40%/cover}
+.when li b{display:block;font-size:19px}.band img.b[src$="i6.jpg"]{object-position:50% 30%}
+.co{grid-template-columns:1fr 1fr;align-items:start}.co>.map{grid-column:1/-1;height:360px}
+.permitBtn{display:block;width:100%;max-width:460px;margin:0 auto;padding:0;border:1px solid var(--line);background:#fff;cursor:zoom-in}.co .permitBtn img{width:100%}.permitCap{text-align:center;margin-top:10px;font-size:15px}
+dialog{margin:auto;padding:0;border:0;max-width:94vw;max-height:94vh;cursor:zoom-out}dialog img{max-height:94vh;width:auto;max-width:94vw}dialog::backdrop{background:rgba(20,15,10,.82)}
+@media(max-width:900px){.co{grid-template-columns:1fr}.co .permitBtn img{width:100%}}
+.hero .wrap{padding-bottom:96px}h1{font-size:clamp(38px,5.4vw,72px);text-shadow:0 2px 18px rgba(30,20,12,.5)}
+.quick{display:grid;grid-template-columns:repeat(3,1fr);max-width:1000px;margin:-52px auto 0;position:relative;z-index:2;background:#fff;border-radius:14px;box-shadow:0 18px 44px rgba(60,45,30,.18);overflow:hidden}
+.quick a{padding:24px;text-align:center;border-left:1px solid var(--line);font-weight:800;font-size:18px}.quick a:first-child{border:0}.quick a:hover{background:var(--soft)}.quick span{display:block;font-size:14px;font-weight:400}
+.band{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-bottom:80px}.band:last-child{margin:0}.band img{width:100%;border-radius:14px}.band.flip img{order:2}.band p{margin:12px 0 18px}.band li{padding:11px 0;border-top:1px solid var(--line)}
+.stage img,.panel,.route li{border-radius:12px}.pill,.over .brand img{border-radius:8px}
+@media(max-width:900px){.hero .wrap{padding-bottom:80px}.quick{margin:-44px 16px 0}.band{grid-template-columns:1fr;gap:24px}.band.flip img{order:0}}
+@media(max-width:600px){.quick{grid-template-columns:1fr}.quick a{border-left:0;border-top:1px solid var(--line);padding:13px}}
+/* 흰색 · 따뜻한 회색 · 먹갈색 + 주황 (파란 바탕 없음) */
+:root{--night:#2e2926;--ink:#2e2926;--or:#e0701f;--soft:#f6f4f1;--line:#e7e2dc;--bg:#fff}
+#service,#ready{background:var(--bg)}.lead p,.note,.band p,.quick span{color:#6e6660}
+#process{background:var(--soft);color:var(--ink);border-radius:0}#process .lead p,.story li p{color:#6e6660}.story li i{color:var(--or)}
+.route li{background:var(--soft);color:#6e6660}.route.ours li{background:var(--or);color:#fff}
+.panel{background:var(--soft)}.days .good,.legend i{background:var(--or)}
+.cta{background:var(--or);color:#fff;padding:72px 0}.cta a{color:#fff}
+#company{background:var(--soft);color:#5d554f}#company h2,#company .info dt{color:var(--ink)}#company .info div{border-color:var(--line)}
+.band img.a,.band img.b{aspect-ratio:1;object-fit:cover;max-width:460px;justify-self:center}.band img.a{object-position:50% 62%}.band img.b{object-position:50% 66%}
+.since{display:inline-block;margin-top:18px!important;padding:6px 14px;border:1px solid rgba(255,255,255,.55);border-radius:6px;font-size:15px!important;font-weight:700;opacity:1!important}
+.know{margin-top:48px;padding:28px 32px;background:#fff;border:1px solid var(--line);border-radius:12px}.know b{font-size:20px}.know ul{margin-top:10px}.know li{padding:9px 0;border-top:1px solid var(--line);color:#5d554f}
 
+.cmp{display:grid;gap:20px}.lane{border-radius:16px;padding:28px 30px 30px}
+.lane.ours{background:#fff6ee;border:2px solid var(--or)}.lane.other{background:var(--soft);border:2px solid var(--line)}
+.who{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:26px}.who img{width:34px;height:34px;border-radius:8px}.who b{font-size:22px}
+.who span{margin-left:auto;padding:5px 14px;border-radius:30px;font-size:14px;font-weight:700;background:var(--or);color:#fff}.other .who span{background:#e6e1da;color:#5d554f}
+.lane ol{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+.lane li{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;font-weight:700;font-size:16px;padding:0 8px}
+.lane li+li::before{content:"";position:absolute;top:39px;right:calc(50% + 48px);width:calc(100% - 96px);border-top:5px solid var(--or);border-radius:3px}
+.other li+li::before{border-top:3px dashed #bdb4aa}
+.dot{display:grid;place-items:center;width:82px;height:82px;border-radius:50%;background:var(--or);color:#fff}.dot svg{width:46px;height:46px}
+.other .dot{background:#fff;color:#8a8178;border:2px solid #d8d1c8}.other .extra .dot{border:2px dashed #a89e93}.other li{color:#6e6660;font-weight:500}
+.co{grid-template-columns:minmax(0,1fr) 460px;align-items:stretch}.coLeft{display:flex;flex-direction:column;gap:24px}
+.coLeft .map{flex:1;height:auto;min-height:200px;border-radius:12px}
+.co .permitBtn{position:relative;margin:0}.co .permitBtn img{display:block;height:auto}
+.permitCap{position:absolute;right:10px;bottom:10px;margin:0;padding:5px 12px;border-radius:30px;background:rgba(46,41,38,.88);color:#fff;font-size:13px}
+@media(max-width:900px){.co{grid-template-columns:1fr}.coLeft .map{flex:none;height:280px}.co .permitBtn{margin:0 auto}
+.lane{padding:22px 18px}.who span{margin-left:0}.lane ol{grid-template-columns:1fr;gap:22px}
+.lane li{flex-direction:row;text-align:left;padding:0}.dot{width:58px;height:58px;flex:none}.dot svg{width:32px;height:32px}
+.lane li+li::before{top:-22px;left:27px;right:auto;width:0;height:22px;border-top:0;border-left:4px solid var(--or)}.other li+li::before{border-top:0;border-left:3px dashed #bdb4aa}}
+
+.over .brand img{border-radius:0;width:46px;height:46px}.who img{border-radius:0;width:40px;height:40px}
+
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.shots figure{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 10px 26px rgba(60,45,30,.07)}
+.shot{display:block;position:relative;width:100%;padding:0;border:0;background:none;cursor:zoom-in}.shot img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.shot span{position:absolute;right:14px;bottom:14px;padding:6px 14px;border-radius:30px;background:rgba(46,41,38,.82);color:#fff;font:700 13px/1.5 inherit;font-family:inherit}
+.shots figcaption{padding:20px 22px 24px}.shots small{font-size:14px;font-weight:800;color:#b4541a}.shots h3{font-size:19px;margin:8px 0;letter-spacing:-.02em}.shots p{font-size:15px;color:#5d554f}
+@media(max-width:900px){.shots{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.shots{grid-template-columns:1fr}}
+.story li{min-height:min(58vh,520px)}.story li small{margin-top:14px;font-size:15px;font-weight:800;color:#b4541a}.story li h3{margin-top:6px}
+@media(max-width:900px){.story li{min-height:0}}
+.hero{height:min(100vh,900px);min-height:620px;background:linear-gradient(0deg,rgba(22,16,12,.93) 0%,rgba(22,16,12,.72) 34%,rgba(22,16,12,.22) 66%,rgba(22,16,12,.55) 100%),url(/img/yard_hd.jpg) center 60%/cover}
+.hero h1{font-size:clamp(38px,5.6vw,80px);line-height:1.16}.hero h1 br.m{display:none}.hero p{max-width:620px}
+.hero .heroCall{border:0;background:var(--or);border-radius:14px;padding:16px 30px;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.hero .heroCall small{opacity:1;font-size:16px;font-weight:700}.hero .heroCall a{font-size:38px}
+.over{color:#fff}.over.solid{color:var(--ink);background:rgba(255,255,255,.97);box-shadow:0 4px 18px rgba(60,45,30,.1)}.over .pill{color:#fff}
+@media(max-width:900px){.hero{height:auto;min-height:calc(100vh - 40px)}.hero .wrap{padding-top:100px}.hero h1 br.m{display:inline}.hero .heroCall{text-align:center}.hero .heroCall a{font-size:30px}}
+.hero .wrap{grid-template-columns:1fr;justify-items:start;gap:26px}
+.hero .heroCall{display:grid;grid-template-columns:58px auto;column-gap:16px;align-items:center;background:none;border:0;border-radius:0;padding:0;box-shadow:none;text-align:left}
+.hero .heroCall::before{content:"";grid-row:1/3;width:58px;height:58px;border-radius:50%;background:var(--or) url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22white%22%3E%3Cpath d=%22M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.600 21 3 13.400 3 4c0-.6.400-1 1-1h3.500c.600 0 1 .400 1 1 0 1.300.200 2.500.600 3.600.100.400 0 .800-.200 1.100z%22/%3E%3C/svg%3E') center/28px no-repeat;box-shadow:0 0 0 7px rgba(224,112,31,.24)}
+.hero .heroCall small{font-size:15px;font-weight:600;color:#ffc89b;line-height:1.3}.hero .heroCall a{font-size:40px;line-height:1.15;letter-spacing:-.01em;color:#fff}
+@media(max-width:900px){.hero .heroCall{text-align:left}.hero .heroCall a{font-size:31px}}
+.know{display:grid;grid-template-columns:260px 1fr;gap:28px;margin-top:64px;padding:32px;background:var(--night);border:0;border-radius:20px;color:#fff}
+.knowHead{align-self:center}.know .knowHead b{display:block;font-size:28px;line-height:1.35;letter-spacing:-.02em}.knowHead p{margin-top:14px;font-size:15px;color:#d9d0c8}
+.know ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0}
+.know li{padding:24px 22px;border:0;border-radius:14px;background:#fff;color:var(--ink)}
+.kIco{display:grid;place-items:center;width:56px;height:56px;border-radius:14px;background:#fdeee0;color:var(--or)}.kIco svg{width:32px;height:32px}
+.know li small{display:block;margin-top:18px;font-size:13px;font-weight:800;color:#b4541a}.know li h3{margin:2px 0 8px;font-size:19px;letter-spacing:-.02em}.know li p{font-size:15px;color:#5d554f}
+.know li.no{background:#fff6ee;box-shadow:inset 0 0 0 2px var(--or)}.know li.no .kIco{background:var(--or);color:#fff}
+.know .chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{padding:3px 10px;border-radius:30px;background:#fff;border:1px solid #f0cdb0;font-size:13.5px;font-weight:700;color:#5d554f}
+@media(max-width:1000px){.know{grid-template-columns:1fr;padding:24px 18px}.know ul{grid-template-columns:1fr}.know .knowHead b br{display:none}}
+
+#ready .lead{margin-bottom:40px}.ready{gap:28px;align-items:stretch}
+#ready .panel{padding:0;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 18px 44px rgba(60,45,30,.1)}
+#ready .cal{padding:0 22px 6px}#ready .calhead{margin:0 -22px 12px;padding:18px 22px;background:var(--night);color:#fff;font-size:21px}
+#ready .calhead button{width:40px;height:40px;border:0;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:22px;cursor:pointer}#ready .calhead button:hover{background:var(--or)}
+#ready .days{gap:5px;font-size:16px}#ready .days .w{font-weight:700;opacity:.5}#ready .days .w:first-child{color:#c4432b;opacity:.9}
+#ready .days .d{width:42px;height:42px;padding:0;margin:0 auto;display:grid;place-items:center;border-radius:50%}
+#ready .days .good{background:var(--or);color:#fff;box-shadow:0 5px 12px rgba(224,112,31,.35)}#ready .days .today{box-shadow:inset 0 0 0 2px var(--ink)}
+#ready .soon{margin-top:14px;padding:18px 22px 22px;background:#fff6ee;border-top:1px solid #f4dcc4}#ready .soon>b{display:block;margin-bottom:10px;font-size:15px;color:#b4541a}
+#ready .nextdays span{border:1px solid #f0cdb0;border-radius:12px;background:#fff;color:var(--ink);font-size:26px}#ready .nextdays small{color:#b4541a;font-weight:700}
+.listCard{padding:22px;background:var(--soft);border-radius:20px}
+#ready .tabbar{gap:6px;padding:6px;border:0;border-radius:50px;background:#fff;box-shadow:0 4px 14px rgba(60,45,30,.07)}
+#ready .tabbar button{margin:0;padding:12px 4px;border:0;border-radius:40px;opacity:1;color:#7a716a;cursor:pointer}#ready .tabbar button[aria-selected=true]{background:var(--or);color:#fff}
+.prog{display:flex;align-items:center;gap:14px;margin:18px 4px 14px}.prog div{flex:1;height:8px;border-radius:8px;background:#e6e0d8;overflow:hidden}.prog i{display:block;width:0;height:100%;background:var(--or);transition:width .3s}.prog b{font-size:14px;color:#6e6660;white-space:nowrap}
+#ready label{align-items:center;margin-top:10px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:#fff;transition:border-color .2s,background .2s}#ready label:hover{border-color:#f0b98a}
+#ready label input{appearance:none;width:28px;height:28px;margin:0;border:2px solid #d5cdc3;border-radius:50%;background:#fff;cursor:pointer}
+#ready label input:checked{border-color:var(--or);background:var(--or) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/18px no-repeat}
+#ready label:has(:checked){border-color:#f0cdb0;background:#fff6ee}
+@media(max-width:900px){.listCard{padding:14px}#ready .tabbar button{font-size:13.5px}#ready .days .d{width:36px;height:36px}}
+
+.pHead{text-align:center;margin-bottom:36px}.pTag{display:inline-block;padding:6px 16px;border-radius:30px;background:#fdeee0;color:#b4541a;font-size:14px;font-weight:800}
+.pHead h2{margin-top:16px}.pHead h2 br{display:none}.pHead h2 em{font-style:normal;color:var(--or)}
+.preSteps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:34px;padding:0}
+.preSteps li{position:relative;display:flex;align-items:center;gap:18px;padding:24px;border-radius:18px;background:#fff;box-shadow:0 14px 34px rgba(60,45,30,.09)}
+.preSteps li>span{display:grid;place-items:center;flex:none;width:64px;height:64px;border-radius:50%;background:var(--or);color:#fff}.preSteps svg{width:34px;height:34px}
+.preSteps b{display:block;font-size:19px;letter-spacing:-.02em}.preSteps p{margin-top:3px;font-size:15px;line-height:1.55;color:#6e6660}
+.preSteps li+li::before{content:"";position:absolute;left:-23px;top:50%;width:10px;height:10px;margin-top:-6px;border:solid var(--or);border-width:3px 3px 0 0;transform:rotate(45deg)}
+.next{display:flex;flex-direction:column;align-items:center;gap:8px;margin:34px 0 36px;font-weight:700;color:#6e6660}
+.next::after{content:"";width:12px;height:12px;border:solid var(--or);border-width:0 3px 3px 0;transform:rotate(45deg)}
+@media(max-width:900px){.pHead h2 br{display:inline}.preSteps{grid-template-columns:1fr;gap:26px}.preSteps li+li::before{left:50%;top:-18px;margin:0 0 0 -5px;transform:rotate(135deg)}}
+.rHead .guide{display:inline-flex;align-items:center;gap:14px;margin-top:22px;padding:10px 26px 10px 10px;border-radius:50px;background:var(--soft);font-size:17px;font-weight:600;color:#5d554f;text-align:left}
+.guide>span{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;background:var(--or);color:#fff}.guide svg{width:26px;height:26px}
+@media(max-width:600px){.rHead .guide{font-size:15px;border-radius:22px;padding:10px 16px 10px 10px}}
+
+#service .band{gap:48px;margin-bottom:32px;padding:44px;border-radius:28px;background:#fff6ee;align-items:center}
+#service .band:last-child{margin-bottom:0}#service .band.flip{background:var(--soft)}
+#service .band>img{max-width:480px;border-radius:22px;border:10px solid #fff;box-shadow:0 20px 44px rgba(90,60,30,.16)}
+#service h2::before{content:"";display:block;width:48px;height:6px;margin-bottom:18px;border-radius:6px;background:var(--or)}
+#service .band p{font-size:17px;margin:12px 0 22px}
+#service ul{list-style:none;padding:0;display:grid;gap:12px}
+#service .band li{display:flex;align-items:center;gap:16px;padding:16px 18px;border:0;border-radius:16px;background:#fff;box-shadow:0 8px 20px rgba(60,45,30,.07)}
+.bIco{display:grid;place-items:center;flex:none;width:52px;height:52px;border-radius:14px;background:var(--or);color:#fff}.bIco svg{width:30px;height:30px}
+#service .flip .bIco{background:var(--night)}
+#service li div{font-weight:700;line-height:1.55}#service .when li div{font-weight:400;color:#5d554f;font-size:15.5px}#service .when li b{font-size:18px;color:var(--ink)}
+@media(max-width:900px){#service .band{gap:24px;padding:20px 16px}#service .band li{padding:14px;gap:12px}.bIco{width:44px;height:44px}.bIco svg{width:26px;height:26px}}
+
+.cta{position:relative;padding:14px 0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 14px,rgba(90,35,0,.07) 14px 28px),linear-gradient(120deg,#e87a28,#cf5f12)}
+.cta .wrap{padding-top:34px;padding-bottom:34px;gap:28px}
+.cta h2{margin:0;font-size:clamp(28px,3.4vw,42px);line-height:1.35;letter-spacing:-.03em}.cta h2 small{display:block;font-size:.78em;font-weight:700;opacity:.9}
+.cta a{display:inline-flex;align-items:center;gap:20px;padding:16px 42px 16px 16px;border-radius:100px;background:#fff;color:#2e2926;font-size:clamp(30px,4.6vw,56px);white-space:nowrap;box-shadow:0 18px 40px rgba(100,40,0,.28)}
+.cta a i{display:grid;place-items:center;flex:none;width:1.5em;height:1.5em;border-radius:50%;background:var(--or);color:#fff}.cta a i svg{width:.78em;height:.78em}
+#company{padding:88px 0}
+#company h2.coHead{text-align:center;font-size:clamp(28px,3.4vw,42px);letter-spacing:-.03em;margin-bottom:40px}.coHead em{font-style:normal;color:var(--or)}
+#company .info{margin:0;padding:10px 28px;border-radius:20px;background:#fff;box-shadow:0 14px 34px rgba(60,45,30,.08)}
+#company .info div{grid-template-columns:190px 1fr;align-items:center;padding:13px 0}#company .info div:last-child{border:0}
+#company .info dt{display:flex;align-items:center;gap:12px}#company .info dd{margin:0}
+.info dt svg{flex:none;width:34px;height:34px;padding:7px;border-radius:10px;background:#fdeee0;color:var(--or)}
+.coLeft .map{border:0;border-radius:20px;box-shadow:0 14px 34px rgba(60,45,30,.08)}
+.permitCard{display:flex;align-items:center;margin:0;height:100%;box-sizing:border-box;padding:18px;border-radius:20px;background:#fff;box-shadow:0 14px 34px rgba(60,45,30,.08)}
+.co .permitCard img{display:block;width:100%;height:auto}
+@media(max-width:900px){.cta .wrap{justify-content:center;text-align:center}.cta a{gap:12px;padding:10px 22px 10px 10px;font-size:clamp(26px,8vw,40px)}.permitCard{padding:12px;height:auto}}
+@media(max-width:600px){#company{padding:56px 0}#company .info{padding:6px 16px}#company .info div{grid-template-columns:1fr;gap:6px}#company .info dd{padding-left:46px}}
+.toTop{position:fixed;right:24px;bottom:24px;z-index:40;display:grid;place-items:center;width:54px;height:54px;padding:0;border:2px solid rgba(255,255,255,.7);border-radius:50%;background:rgba(46,41,38,.5);backdrop-filter:blur(4px);color:#fff;box-shadow:0 8px 22px rgba(30,18,8,.3);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s}.toTop.show{opacity:1;visibility:visible;transform:none}.toTop:hover{background:var(--or)}.toTop svg{width:26px;height:26px}@media(max-width:900px){.toTop{right:14px;bottom:14px;width:48px;height:48px}}
+.over{transition:background .25s,box-shadow .25s}
+.over .brand{gap:13px}
+.over .brand b{font-size:22px;font-weight:800}
+.over .brand small{margin-top:2px;opacity:.85;font-weight:600;letter-spacing:.02em}
+.over nav{gap:4px;padding:6px;border-radius:50px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(10px)}
+.over nav a{padding:9px 20px;border-radius:40px;font-size:16px;font-weight:700;line-height:1.4;transition:background .2s,color .2s}
+.over nav a:hover{background:rgba(255,255,255,.22)}
+.over nav a.here{background:var(--or);color:#fff}
+.over .pill{display:inline-flex;align-items:center;gap:10px;padding:6px 22px 6px 6px;border:0;border-radius:50px;background:#fff;color:#2e2926;font-size:18px;font-weight:800;white-space:nowrap;box-shadow:0 8px 22px rgba(30,18,8,.24)}
+.over .pill i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--or);color:#fff}.over .pill i svg{width:20px;height:20px}
+.over.solid nav{background:var(--soft);border-color:var(--line)}
+.over.solid nav a:hover{background:#fdeee0;color:#b4541a}
+.over.solid nav a.here{background:var(--or);color:#fff}
+.over.solid .pill{background:var(--or);color:#fff;box-shadow:0 8px 20px rgba(224,112,31,.3)}
+.over.solid .pill i{background:#fff;color:var(--or)}
+@media(max-width:900px){.over nav{display:none}.over .brand{gap:8px}.over .brand b{font-size:18px}.over .brand img{width:38px;height:38px}.over .pill{gap:7px;padding:5px 12px 5px 5px;font-size:15px}.over .pill i{width:30px;height:30px}.over .pill i svg{width:17px;height:17px}}
+
+@media (prefers-reduced-motion:no-preference){
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes slide{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+@keyframes ring{0%,70%,100%{transform:none}74%,82%{transform:rotate(-14deg)}78%,86%{transform:rotate(14deg)}90%{transform:none}}
+.rv{opacity:0}.rv.in{animation:rise .7s cubic-bezier(.2,.7,.2,1) var(--d,0s) both}.rv.rvL.in{animation-name:slide}
+.hero h1,.hero h1~p,.hero .heroCall{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero h1{animation-delay:.1s}.hero h1~p{animation-delay:.35s}.hero h1~.since{animation-delay:.5s}.hero .heroCall{animation-delay:.65s}
+.cta a i{animation:ring 3.2s ease-in-out infinite}
+}
+
+.quick{max-width:1060px;gap:14px;padding:14px;border-radius:24px}
+.quick a{display:flex;align-items:center;gap:16px;padding:20px 18px;border:1px solid var(--line);border-radius:16px;background:#fff;text-align:left;transition:border-color .2s,background .2s,box-shadow .2s}
+.quick a:first-child{border:1px solid var(--line)}
+.quick a:hover,.quick a:focus-visible{border-color:var(--or);background:#fff7f0;box-shadow:0 10px 24px rgba(224,112,31,.16)}
+.quick a>b{flex:1;min-width:0;font-size:19px;font-weight:800;line-height:1.35;letter-spacing:-.02em}
+.quick a>b span{margin-top:3px;font-size:14px;letter-spacing:0}
+.qIco{display:grid;place-items:center;flex:none;width:56px;height:56px;border-radius:16px;background:#fdeee0;color:var(--or);transition:.2s}.qIco svg{width:30px;height:30px}
+.qGo{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--ink);transition:.2s}.qGo svg{width:18px;height:18px}
+.quick a:hover .qIco,.quick a:hover .qGo{background:var(--or);color:#fff}
+@media(max-width:900px){.quick{gap:8px;padding:8px;border-radius:20px}.quick a,.quick a:first-child{gap:14px;padding:12px}.qIco{width:46px;height:46px;border-radius:13px}.qIco svg{width:25px;height:25px}.quick a>b{font-size:17px}}
+
+@media(min-width:901px){
+.stage{height:min(78vh,610px);border-radius:24px;background:#2e2926;box-shadow:0 26px 60px rgba(60,40,20,.24)}
+.stage [data-shot]{inset:12px 12px auto 12px;width:calc(100% - 24px);height:calc(100% - 112px);border-radius:16px}
+.shotCap{position:absolute;left:12px;right:12px;bottom:100px;display:flex;align-items:center;gap:14px;padding:56px 18px 16px;border-radius:0 0 16px 16px;background:linear-gradient(transparent,rgba(25,18,12,.82));color:#fff}
+.shotCap b{padding:6px 14px;border-radius:30px;background:var(--or);font-size:18px;line-height:1.2}
+.shotCap span{font-size:21px;font-weight:800;letter-spacing:-.02em}
+.shotCap em{margin-left:auto;font-style:normal;font-weight:700;opacity:.75}
+.thumbs{position:absolute;left:12px;right:12px;bottom:12px;display:grid;grid-template-columns:repeat(6,1fr);gap:8px;height:76px}
+.thumbs button{padding:0;min-width:0;border:3px solid transparent;border-radius:12px;background:none;overflow:hidden;cursor:pointer;opacity:.5;transition:opacity .25s,border-color .25s}
+.thumbs button:hover{opacity:.85}.thumbs button.on{border-color:var(--or);opacity:1}
+.stage .thumbs img{position:static;display:block;width:100%;height:100%;object-fit:cover;opacity:1;border-radius:8px}
+}
+@media(max-width:900px){.shotCap,.thumbs{display:none}.story li{margin-bottom:18px;padding:12px 12px 22px;border-radius:20px;background:#fff;box-shadow:0 12px 30px rgba(60,45,30,.1)}.story li img{margin-bottom:16px}.story li i,.story li small,.story li h3,.story li p{padding:0 8px}.story li i{font-size:52px}.story li h3{margin-bottom:8px;font-size:22px;line-height:1.35;word-break:keep-all}}
+</style></head><body><header class="over"><div class="wrap"><a class="brand" href="#"><img src="/img/logo.svg" alt=""><span><b>태원익스프레스</b><small>부산 보관이사 전문</small></span></a><nav><a href="#process">보관 과정</a><a href="#service">서비스</a><a href="#ready">이사 준비</a><a href="#company">회사</a></nav><a class="pill" href="tel:01045501114"><i><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5l3 5-2.3 2c1.5 3.1 3.3 4.9 6.3 6.3l2-2.3 5 3c-.4 2.6-2.2 3.5-4 3.5C9.5 21 3 14.5 3 7.5c0-1.8.9-3.6 3.5-4z"/></svg></i>010-4550-1114</a></div></header>
+<div class="hero"><div class="wrap"><div><h1>창고에서 <br class="m">짐을 내리지 않는<br>보관이사</h1><p>인테리어 공사, 매매·전세 일정 차이, 해외 체류 등으로 당일 입주가 어려울 때, 짐을 맡겨 두는 보관이사입니다.</p><p class="since">태원익스프레스 · 관허 231호</p></div><div class="heroCall"><small>전화 상담</small><a href="tel:01045501114">010-4550-1114</a></div></div></div>
+<div class="quick"><a href="#service"><i class="qIco"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v11H3zM7 10v5M10.3 10v5M13.7 10v5M17 10v5"/></svg></i><b>보관이사<span>입주 날짜가 안 맞을 때</span></b><i class="qGo"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></i></a><a href="#when"><i class="qIco"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a9 9 0 100-18 9 9 0 000 18zM12 7v5l3.5 2"/></svg></i><b>이럴 때 맡기세요<span>공사 · 날짜 차이 · 해외 체류</span></b><i class="qGo"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></i></a><a href="#ready"><i class="qIco"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v15H4zM4 10.5h16M8 3v5M16 3v5M8.5 15.5l2.5 2.5 4.5-4.5"/></svg></i><b>손 없는 날<span>이사 날짜 확인하기</span></b><i class="qGo"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg></i></a></div><section id="service"><div class="wrap"><div class="band"><img src="/img/i9.jpg" alt="지게차가 컨테이너를 들어 올리는 그림" class="a"><div><h2>보관이사</h2><p>짐을 일일이 내렸다 다시 싣지 않아 파손과 분실 걱정이 줄어듭니다.</p><ul><li><span class="bIco"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14h24v22H6zM12 19v12M18 19v12M24 19v12M36 8v32h8"/></svg></span><div>짐을 바닥에 내리지 않고 지게차로 컨테이너 자체를 싣고 적재</div></li><li><span class="bIco"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20L24 8l19 12v20H5zM15 40V26h18v14"/></svg></span><div>태원 자가 창고 부지 보관 및 합리적인 보관료</div></li><li><span class="bIco"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11h34v30H7zM7 20h34M16 6v10M32 6v10M17 30l5 5 10-10"/></svg></span><div>원하시는 날짜에 맞춰 컨테이너 출고 후 입주 진행</div></li></ul></div></div><div class="band flip" id="when"><img src="/img/i6.jpg" alt="전화로 이사 일정을 상담하는 그림" class="b"><div><h2>이럴 때 맡기세요</h2><p>이사 나가는 날과 들어가는 날 사이가 비어 있다면 보관이사가 필요합니다.</p><ul class="when"><li><span class="bIco"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 10h24v10H8zM32 15h8v10H22v7M19 32h6v10h-6z"/></svg></span><div><b>인테리어 공사</b>공사하는 동안 짐을 맡기고, 끝난 뒤 입주합니다.</div></li><li><span class="bIco"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17h28M30 10l7 7-7 7M39 33H11M18 26l-7 7 7 7"/></svg></span><div><b>매매 · 전세 일정 차이</b>집을 비우는 날과 새집에 들어가는 날이 다를 때 맡깁니다.</div></li><li><span class="bIco"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M43 5L5 21l15 6 6 15zM20 27L43 5"/></svg></span><div><b>해외 체류</b>집을 비우는 기간 동안 컨테이너째 보관합니다.</div></li></ul></div></div></div></section><section id="process"><div class="wrap"><div class="pHead"><span class="pTag">상담부터 입주까지</span><h2>보관이사, <br><em>이렇게 진행됩니다</em></h2></div><ol class="preSteps"><li><span><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 7l6 10-5 4c3 6 7 10 12 12l4-5 10 6c-1 6-5 8-9 8C19 41 7 28 7 15c0-4 2-7 7-8z"/></svg></span><div><b>전화 상담</b><p>먼저 전화로 상담합니다</p></div></li><li><span><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 23L24 9l17 14M12 20v20h24V20M18 31l4 4 8-9"/></svg></span><div><b>방문 확인</b><p>방문해 짐의 양을 확인합니다</p></div></li><li><span><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15h38v22H5zM12 20v12M19 20v12M26 20v12M33 20v12"/></svg></span><div><b>포장해서 싣기</b><p>보관용 자재로 포장해 전용 컨테이너에 싣습니다</p></div></li></ol><p class="next">그다음은 아래 순서입니다</p>
+<div class="story"><div class="stage"><img data-shot="0" class="on" src="/img/g1.jpg" alt="짐을 내리지 않는 지게차 하차"><img data-shot="1" class="" src="/img/g2.jpg" alt="전용 지게차 적재"><img data-shot="2" class="" src="/img/g3.jpg" alt="태원 자가 창고 부지 전경"><img data-shot="3" class="" src="/img/g4.jpg" alt="대형 지게차와 전용 보관 컨테이너"><img data-shot="4" class="" src="/img/g5.jpg" alt="보관 후 재입주 컨테이너 상차"><img data-shot="5" class="" src="/img/g6.jpg" alt="부산 전지역 맞춤 출고"></div><ol><li data-step="0" class="on"><img src="/img/g1.jpg" alt="짐을 내리지 않는 지게차 하차"><i>1</i><small>컨테이너 통째 하차</small><h3>짐을 내리지 않는 지게차 하차</h3><p>이사 차량 적재함에서 20피트 컨테이너 자체를 대형 지게차로 들어 올려 그대로 내립니다.</p></li><li data-step="1" class=""><img src="/img/g2.jpg" alt="전용 지게차 적재"><i>2</i><small>적재 작업</small><h3>전용 지게차 적재</h3><p>전용 지게차로 흔들림 없이 컨테이너를 들어 올려 안전하게 적재합니다.</p></li><li data-step="2" class=""><img src="/img/g3.jpg" alt="태원 자가 창고 부지 전경"><i>3</i><small>자가 창고 부지</small><h3>태원 자가 창고 부지 전경</h3><p>부산 금정구 회동동 자가 부지에서 외부 임대 창고 수수료 없이 합리적인 보관료로 관리합니다. 보관 중에 방문하실 수 있습니다.</p></li><li data-step="3" class=""><img src="/img/g4.jpg" alt="대형 지게차와 전용 보관 컨테이너"><i>4</i><small>전용 장비 보유</small><h3>대형 지게차와 전용 보관 컨테이너</h3><p>컨테이너 전용 대형 지게차를 직접 보유·운용합니다. 컨테이너마다 번호를 붙여 관리합니다.</p></li><li data-step="4" class=""><img src="/img/g5.jpg" alt="보관 후 재입주 컨테이너 상차"><i>5</i><small>입주 당일 상차</small><h3>보관 후 재입주 컨테이너 상차</h3><p>보관이 끝난 컨테이너를 짐을 다시 쌓는 일 없이 화물차에 바로 올려 고객님 댁으로 출발합니다.</p></li><li data-step="5" class=""><img src="/img/g6.jpg" alt="부산 전지역 맞춤 출고"><i>6</i><small>출고·운송</small><h3>부산 전지역 맞춤 출고</h3><p>보관을 마친 컨테이너를 안전하게 옮깁니다. 입주일이 바뀌면 일정을 확인해 가능하면 출고일을 바꿔 드립니다.</p></li></ol></div><div class="know"><div class="knowHead"><b>맡기기 전에 <br>알아 두세요</b><p>이사 날 당황하지 않도록 미리 확인해 주세요.</p></div><ul><li class=""><span class="kIco"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 5h22v38H13zM13 19h22M18 11v4M18 24v7"/></svg></span><small>이사 전에</small><h3>냉장고 비우기</h3><p>냉장고 속 음식은 이사 전에 비워 주세요.</p></li><li class=""><span class="kIco"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17h30v24H9zM18 17v-6h12v6M9 27h30M24 24v6"/></svg></span><small>따로 챙기기</small><h3>쓰실 물건</h3><p>보관하는 동안 쓰실 물건은 따로 챙겨 두시면 편합니다.</p></li><li class="no"><span class="kIco"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6a18 18 0 100 36 18 18 0 100-36M11.5 11.5l25 25"/></svg></span><small>맡지 않아요</small><h3>보관하지 않는 물건</h3><p class="chips"><span>음식물</span><span>화분</span><span>귀중품</span><span>현금</span><span>중요 서류</span><span>가스통 등 위험물</span></p></li></ul></div></div></section>
+<section><div class="wrap"><div class="lead"><h2>일반 창고 보관과<br>무엇이 다를까요?</h2><p>짐을 여러 번 옮길수록 찍히거나 잃어버릴 걱정이 커집니다.<br>짐 재적재 횟수를 줄여 가구·가전의 긁힘과 파손을 예방합니다.</p></div><div class="cmp"><div class="lane ours"><div class="who"><img src="/img/logo.svg" alt=""><b>태원익스프레스</b><span>짐은 컨테이너 안에 그대로</span></div><ol><li><span class="dot"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 23L24 9l17 14M12 20v20h24V20M19 40V29h10v11"/></svg></span><span class="tx">집에서 컨테이너에 싣기</span></li><li><span class="dot"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h28v22H3zM10 17v12M17 17v12M24 17v12M31 20h8l6 8v6H31M9 38a3 3 0 106 0 3 3 0 10-6 0M33 38a3 3 0 106 0 3 3 0 10-6 0"/></svg></span><span class="tx">컨테이너째 이동</span></li><li><span class="dot"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 26h18v14H5zM25 26h18v14H25zM15 10h18v14H15zM11 30v6M17 30v6M31 30v6M37 30v6M21 14v6M27 14v6"/></svg></span><span class="tx">컨테이너째 보관</span></li><li><span class="dot"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 23L24 9l17 14M12 20v20h24V20M19 40V29h10v11M33 8l4 4 7-8"/></svg></span><span class="tx">컨테이너째 새집으로</span></li></ol></div><div class="lane other"><div class="who"><b>일반 창고 보관</b><span>중간에 내리고, 쌓고, 다시 꺼냄</span></div><ol><li><span class="dot"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 23L24 9l17 14M12 20v20h24V20M19 40V29h10v11"/></svg></span><span class="tx">집에서 차에 싣기</span></li><li class="extra"><span class="dot"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 27h22v15H13zM24 5v17M17 15l7 7 7-7"/></svg></span><span class="tx">창고 앞에서 내리기</span></li><li class="extra"><span class="dot"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 27h16v15H7zM25 27h16v15H25zM16 10h16v15H16z"/></svg></span><span class="tx">창고 안에 다시 쌓기</span></li><li class="extra"><span class="dot"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 27h22v15H13zM24 22V5M17 12l7-7 7 7"/></svg></span><span class="tx">다시 꺼내 차에 싣기</span></li></ol></div></div></div></section>
+<section id="ready"><div class="wrap"><div class="pHead rHead"><span class="pTag">이사 준비</span><h2>이사 날짜와 <br><em>준비사항</em></h2><p class="guide"><span><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11h34v30H7zM7 20h34M16 6v10M32 6v10M17 30l5 5 10-10"/></svg></span>손 없는 날을 확인하고, 시기별 준비사항을 눌러 체크해 보세요.</p></div><div class="ready"><div class="panel"><div class="cal"><div class="calhead"><button data-m="-1" aria-label="이전 달">‹</button><b class="ym"></b><button data-m="1" aria-label="다음 달">›</button></div><div class="days"></div><p class="legend"><i></i>손 없는 날</p></div><div class="soon"><b>다가오는 손 없는 날</b><div class="nextdays"></div></div></div><div class="listCard"><div class="tabs"><div class="tabbar" role="tablist"><button role="tab" aria-selected="true" data-t="0">이사 1~2주 전</button><button role="tab" aria-selected="false" data-t="1">이사 2~3일 전</button><button role="tab" aria-selected="false" data-t="2">이사 당일</button></div><div class="prog"><div><i></i></div><b></b></div><div class="pane" data-p="0"><label><input type="checkbox"><span><b>엘리베이터 사용 예약 및 관리실 신고</b><em>사다리차 진입 가능 여부도 함께 확인해 주세요.</em></span></label><label><input type="checkbox"><span><b>인터넷 · TV · 정수기 · 에어컨 이전 접수</b><em>성수기에는 설치 기사 예약이 빨리 마감됩니다.</em></span></label><label><input type="checkbox"><span><b>안 쓰는 대형 가구 · 가전 폐기물 신청</b><em>이사 전 미리 비우면 짐 부피와 비용을 줄일 수 있습니다.</em></span></label><label><input type="checkbox"><span><b>관리비 · 가스 · 전기 · 수도 정산 일정 확인</b><em>자동이체 해지 및 이사 당일 정산 방법을 체크하세요.</em></span></label></div><div class="pane" data-p="1" hidden><label><input type="checkbox"><span><b>냉장고 · 김치냉장고 속 음식 비우기</b><em>보관이사 시에는 음식물을 완전히 비워 주세요.</em></span></label><label><input type="checkbox"><span><b>세탁기 물 빼기 및 배수 호스 정리</b><em>동파 및 이동 중 물 샘 방지를 위해 잔수를 제거합니다.</em></span></label><label><input type="checkbox"><span><b>귀중품 · 현금 · 중요 서류 별도 보관</b><em>계약서·인감·신분증 등은 개인 가방에 직접 챙겨 주세요.</em></span></label><label><input type="checkbox"><span><b>도시가스 철거 예약 (당일 오전 방문)</b><em>지역 도시가스 고객센터에 미리 철거 예약을 해두세요.</em></span></label></div><div class="pane" data-p="2" hidden><label><input type="checkbox"><span><b>보관 중 바로 쓸 옷 · 생필품 따로 챙기기</b><em>컨테이너 봉인 후에도 필요한 계절옷·약 등은 분리해 두세요.</em></span></label><label><input type="checkbox"><span><b>현관 비밀번호 · 주차 등록 · 새집 열쇠 확인</b><em>출발지·도착지 출입 정보를 미리 공유하면 작업이 빨라집니다.</em></span></label><label><input type="checkbox"><span><b>공과금 계량기 검침 사진 촬영 및 정산</b><em>전기·수도·가스 계량기 숫자를 사진으로 남겨두면 안전합니다.</em></span></label><label><input type="checkbox"><span><b>신발장 · 베란다 · 창고 누락 물품 최종 확인</b><em>종량제 봉투를 넉넉히 준비해 마무리 정리에 활용하세요.</em></span></label></div></div></div></div></div></section>
+<div class="cta"><div class="wrap"><h2><small>보관이사,</small>전화로 상담하세요</h2><a href="tel:01045501114"><i><svg class="" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5l3 5-2.3 2c1.5 3.1 3.3 4.9 6.300 6.300l2-2.300 5 3c-.4 2.600-2.200 3.500-4 3.500C9.500 21 3 14.500 3 7.500c0-1.800.9-3.600 3.500-4z"/></svg></i>010-4550-1114</a></div></div>
+<section id="company"><div class="wrap"><h2 class="coHead">회사정보 · <em>오시는 길</em></h2><div class="co"><div class="coLeft"><dl class="info"><div><dt><svg class="" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V6l8-3 8 3v15M9 21v-5h6v5M8 9h1M15 9h1M8 12.5h1M15 12.5h1"/></svg>상호</dt><dd>태원익스프레스</dd></div><div><dt><svg class="" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 11a4 4 0 100-8 4 4 0 000 8zM4.5 21c.8-4 3.800-6 7.500-6s6.700 2 7.500 6"/></svg>대표자</dt><dd>강태섭</dd></div><div><dt><svg class="" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7"/></svg>사업자등록번호</dt><dd>621-18-15213</dd></div><div><dt><svg class="" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.500 7.800-8 9-4.500-1.200-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg>운송사업허가번호</dt><dd>제09-231호</dd></div><div><dt><svg class="" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v15H4zM4 10.500h16M8 3v5M16 3v5"/></svg>허가연월일</dt><dd>2002년 4월 2일</dd></div><div><dt><svg class="" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c4.500-4.800 7-8.300 7-11.500a7 7 0 10-14 0c0 3.200 2.500 6.700 7 11.500zM12 12a2.500 2.500 0 100-5 2.500 2.500 0 000 5z"/></svg>본사</dt><dd>부산광역시 해운대구 재반로 57-14 (재송동 474)</dd></div><div><dt><svg class="" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v11H3zM7 10v5M10.300 10v5M13.700 10v5M17 10v5"/></svg>보관창고</dt><dd>부산광역시 금정구 회동동 558-4</dd></div></dl><iframe class="map" title="보관창고 위치 지도" src="https://maps.google.com/maps?q=%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B8%88%EC%A0%95%EA%B5%AC%20%ED%9A%8C%EB%8F%99%EB%8F%99%20558-4&z=16&output=embed" loading="lazy"></iframe></div><div><figure class="permitCard"><img src="/img/permit.jpg" alt="화물자동차운송주선사업허가증 제09-231호"></figure></div></div></div></section><script>const D={"2026-01":[7,8,17,18,27,28],"2026-02":[6,7,16,25,26],"2026-03":[7,8,17,18,27,28],"2026-04":[6,7,16,25,26],"2026-05":[5,6,15,16,25,26],"2026-06":[4,5,14,23,24],"2026-07":[3,4,13,22,23],"2026-08":[1,2,11,12,21,22,31],"2026-09":[1,10,19,20,29,30],"2026-10":[9,10,19,20,29,30],"2026-11":[8,17,18,27,28],"2026-12":[7,8,17,18,27,28],"2027-01":[6,7,16,17,26,27],"2027-02":[5,6,15,16,25,26],"2027-03":[7,16,17,26,27],"2027-04":[5,6,15,16,25,26],"2027-05":[5,14,15,24,25],"2027-06":[3,4,13,14,23,24],"2027-07":[3,12,13,22,23],"2027-08":[1,10,11,20,21,30,31],"2027-09":[9,10,19,20,29],"2027-10":[8,9,18,19,28],"2027-11":[6,7,16,17,26,27],"2027-12":[6,7,16,17,26,27]},now=new Date();let y=now.getFullYear(),m=now.getMonth();
+const key=(a,b)=>a+'-'+String(b+1).padStart(2,'0');
+function draw(){document.querySelectorAll('.cal').forEach(c=>{c.querySelector('.ym').textContent=y+'년 '+(m+1)+'월';const good=D[key(y,m)]||[];
+let h=[...'일월화수목금토'].map(w=>'<span class="w">'+w+'</span>').join('')+'<span></span>'.repeat(new Date(y,m,1).getDay());
+for(let d=1;d<=new Date(y,m+1,0).getDate();d++){const t=y===now.getFullYear()&&m===now.getMonth()&&d===now.getDate();h+='<span class="d'+(good.includes(d)?' good':'')+(t?' today':'')+'">'+d+'</span>';}c.querySelector('.days').innerHTML=h;});}
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{m+=+b.dataset.m;if(m<0){m=11;y--}if(m>11){m=0;y++}draw()});draw();
+document.querySelectorAll('.tabbar button').forEach(b=>b.onclick=()=>{const r=b.closest('.tabs');r.querySelectorAll('.tabbar button').forEach(x=>x.setAttribute('aria-selected',x===b));r.querySelectorAll('.pane').forEach(p=>p.hidden=p.dataset.p!==b.dataset.t)});
+const up=(D[key(now.getFullYear(),now.getMonth())]||[]).filter(d=>d>=now.getDate()).map(d=>[now.getMonth()+1,d]);
+const nx=new Date(now.getFullYear(),now.getMonth()+1,1);(D[key(nx.getFullYear(),nx.getMonth())]||[]).forEach(d=>up.push([nx.getMonth()+1,d]));
+document.querySelectorAll('.nextdays').forEach(e=>e.innerHTML=up.slice(0,4).map(([a,d])=>'<span><small>'+a+'월</small>'+d+'</span>').join(''));
+const steps=[...document.querySelectorAll('[data-step]')];if(steps.length){const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const i=e.target.dataset.step;document.querySelectorAll('[data-shot]').forEach(s=>s.classList.toggle('on',s.dataset.shot===i));steps.forEach(s=>s.classList.toggle('on',s===e.target))}),{rootMargin:'-45% 0px -45% 0px'});steps.forEach(s=>io.observe(s))}
+const hd=document.querySelector('.over');if(hd){const f=()=>hd.classList.toggle('solid',scrollY>40);addEventListener('scroll',f);f()}</script><button class="toTop" type="button" aria-label="맨 위로"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5.5 11.5L12 5l6.5 6.5"/></svg></button><script>(()=>{const b=document.querySelector(".toTop");const f=()=>b.classList.toggle("show",scrollY>600);b.onclick=()=>scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});addEventListener("scroll",f,{passive:true});f()})()</script><script>(()=>{const links=[...document.querySelectorAll('.over nav a')];const f=()=>{let cur=null,top=-1e9;links.forEach(a=>{const t=document.querySelector(a.hash).getBoundingClientRect().top;if(t<=innerHeight*.4&&t>top){top=t;cur=a}});links.forEach(a=>a.classList.toggle('here',a===cur))};addEventListener('scroll',f,{passive:true});f()})()</script><script>(()=>{
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);e.target.classList.add('in')}),{rootMargin:'0px 0px -8% 0px'});
+[[".quick a",0.12],["#service .band>img",0],["#service .band>div",0.15],[".pHead",0],[".preSteps li",0.18],[".next",0],[".knowHead",0],[".know ul li",0.15],[".lead",0],[".lane .who",0.1],[".lane.ours li",0.3,"left"],[".lane.other li",0.3,"left"],[".ready>*",0.15],[".cta h2",0,"left"],[".cta a",0.15],[".coHead",0],["#company .info div",0.07,"left"],[".coLeft .map",0],[".permitCard",0.15]].forEach(([q,step,dir])=>{const n=new Map();document.querySelectorAll(q).forEach(el=>{const i=n.get(el.parentNode)||0;n.set(el.parentNode,i+1);el.style.setProperty('--d',(i*step+(step&&i===0&&q==='#service .band>div'?step:0))+'s');el.classList.add('rv');if(dir)el.classList.add('rvL');
+el.addEventListener('animationend',ev=>{if(ev.target===el)el.classList.remove('rv','rvL','in')});io.observe(el)})});
+})()</script><script>(()=>{
+const stage=document.querySelector('.stage');if(!stage)return;
+const shots=[...stage.querySelectorAll('[data-shot]')],steps=[...document.querySelectorAll('[data-step]')],two=n=>String(n).padStart(2,'0');
+const cap=document.createElement('div');cap.className='shotCap';cap.innerHTML='<b></b><span></span><em></em>';
+const bar=document.createElement('div');bar.className='thumbs';
+shots.forEach((s,i)=>{const t=steps[i].querySelector('small').textContent;const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',(i+1)+'. '+t);const m=new Image();m.src=s.getAttribute('src');m.alt='';b.append(m);
+b.onclick=()=>steps[i].scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});bar.append(b)});
+stage.append(cap,bar);
+const f=()=>{const i=Math.max(0,shots.findIndex(s=>s.classList.contains('on')));cap.children[0].textContent=two(i+1);cap.children[1].textContent=steps[i].querySelector('small').textContent;cap.children[2].textContent='/ '+two(shots.length);[...bar.children].forEach((b,k)=>b.classList.toggle('on',k===i))};
+const mo=new MutationObserver(f);shots.forEach(s=>mo.observe(s,{attributes:true,attributeFilter:['class']}));f();
+})()</script></body></html><script>(()=>{const t=document.querySelector('#ready .tabs');const draw=()=>{const p=t.querySelector('.pane:not([hidden])'),a=p.querySelectorAll('input'),n=p.querySelectorAll('input:checked').length;t.querySelector('.prog i').style.width=(n/a.length*100)+'%';t.querySelector('.prog b').textContent=n+' / '+a.length+' 완료'};t.addEventListener('change',draw);t.querySelector('.tabbar').addEventListener('click',()=>setTimeout(draw));draw()})()</script>
